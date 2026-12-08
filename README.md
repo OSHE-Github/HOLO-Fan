@@ -27,14 +27,14 @@ The repository is organized as follows:
    Link: [Release](Releases)
  
 4. **Step and Assembly** -
+
+    Link: [Physical Model]( https://github.com/OSHE-Github/HOLO-Fan/tree/cce1135705a92cb83c90cb20e73367e4d95289e1/Physical%20Model)
  
-   Link: [Physical Model](Physcial Model)
- 
-5. **App** - 
+6. **App** - 
  
    Link: [app](app)
  
-6. **Documents** -
+7. **Documents** -
  
    Link: [Documnets](Documents)
 
