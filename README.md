@@ -1,6 +1,11 @@
 # HOLO-Fan
+![Project State](https://img.shields.io/badge/State-Functional_Prototype-yellow)
+![Software License](https://img.shields.io/badge/Software-GNU%20GPL%20v3-blue)
+![Hardware License](https://img.shields.io/badge/Hardware-CERN--OHL--S%20v2-green)
+
 This project is about designing and building an open-source holographic display fan for outreach events and educational demonstration.
 
+---
 ## Project Details
 The HOLO-Fan project centers on the development of an open-source holographic display utilizing Persistence of Vision (POV) technology. While commercial LED fans are available, they typically function as "closed" proprietary hardware, restricting user modification or the integration of external programming. This project provides a fully transparent, bottom-up design—encompassing both the 2D-printed structural frame and the underlying control code—allowing for universal repair, customization, and expansion.
 
@@ -12,12 +17,24 @@ The HOLO-Fan project centers on the development of an open-source holographic di
   
 </div>
 
+---
 ## Current State
 - A functional motor and slip ring
 - The Blades (LEDs) performs as intended once the update is installed
 - Quiet safety Enclosement
 - App simulation and Image Conversion
-  
+- Simple to disassembly when needed 
+
+---
+## Features
+- Open-source hardware and frimware
+- 3D-printeable frame
+- Bluetooth capable
+- User friendly app
+- Custom PCB Blades
+- Handmade slip ring
+
+---
 ## 📋 Project Structure
 The repository is organized as follows:
 1. **Arduino** -
@@ -34,44 +51,42 @@ The repository is organized as follows:
  
 5. **Step and Assembly** -
 
-    Link: [Physical Model]( https://github.com/OSHE-Github/HOLO-Fan/tree/cce1135705a92cb83c90cb20e73367e4d95289e1/Physical%20Model)
+    Link: [Physical Model](https://github.com/OSHE-Github/HOLO-Fan/tree/cce1135705a92cb83c90cb20e73367e4d95289e1/Physical%20Model)
  
-6. **Release** - Download app for simulation for Holo-fan
+6. **Desktop App** - Download app for simulation for Holo-fan
  
    Link: [Release](Releases)
  
-7. **Desktop App** - 
+7. **App Code** - 
 
    Link: [app](app)
 
-## Features
-- Open-source hardware and frimware
-- 3D-printeable frame
-- 
-
+---
 ## 📂 Documentation  
 
 ### 💸 Bill of Materials
 
 [BOM](https://github.com/OSHE-Github/HOLO-Fan/blob/main/Documents/HOLOFan%20Bill%20of%20Materials.xlsx) includes the  ESP32 nano board, motor, resistors, capacitor, PCBs, etc.
 
-### Fan blades Schematic
+### 📖 Fan Schematic
 
-[Full Schematic](https://github.com/OSHE-Github/HOLO-Fan/blob/main/Documents/) includes a pdf version of the PCB blades. 
+[Full Schematic](https://github.com/OSHE-Github/HOLO-Fan/blob/68455e73d8496c27530d7600daafecdeadc5bc31/Documents/HOLOFanFullSchematic.pdf) includes the overview of the Holo-Fan power distribute in a pdf format.
 
-### Checklist
+[Blade Schematic](https://github.com/OSHE-Github/HOLO-Fan/blob/68455e73d8496c27530d7600daafecdeadc5bc31/PCB/HOLOFan%20Schematic.pdf) includes a pdf version of the PCB blades layout. 
 
-### Images
+### ✔️ Checklist
 
+### 📷 Images
 
-## Tools Used
-### Software
+---
+## 🛠️ Tools Used
+### 💻 Software
 - Arduino IDE 
 - KiCad
 - GitHub Desktop
 - OnShape (frame design)
 
-### Hardware
+### 🧰 Hardware
 - 3D printer
 - Soldering iron
 - Multimeter
@@ -79,10 +94,12 @@ The repository is organized as follows:
 - Tweezers
 - Hot air station
 
-## Assembly Overview
+---
+## ⚙️ Assembly Overview
 1. 
 [Assembly Guide]()
 
+---
 ## 🚧 Next on the Project
 1. Bluetooth between app and microcontroller
 2. Better power distributing
@@ -90,17 +107,21 @@ The repository is organized as follows:
 4. Cable Management and Black PCB Blades
 5. More human factor testing
 
-## Semester End Report
+---
+## 📜 Semester End Report
 For the Enterprise Program at Michigan Tech there is a end of semester and project report for the project to summarize the progress of the project.
 [Report - Fall 2026]()
 
+---
 ## 👥 Team
 
 **Current team (Fall 2026):** Emma Albert, Jackson Wiles, Auston Deegan, Lindsay Stone, Alycia Greer
 
+---
 ## 🤝 Acknowledgements
-This project is supported by the Open Source Hardware Enterprise at Michigan Technological University.
+This project is supported by the [Open Source Hardware Enterprise](https://oshe.io/) at Michigan Technological University and Bambu Labs.
 
+---
 ## Helpful Links (including Libraries)
 - [pov-library](https://github.com/shurik179/pov-library)
 - [Arduino - Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel)
@@ -122,7 +143,7 @@ This project is supported by the Open Source Hardware Enterprise at Michigan Tec
 - [Python - Re](https://docs.python.org/3/library/re.html#module-re)
 - [Python - Threading](https://docs.python.org/3/library/threading.html)
 - [Python - bleak](https://bleak.readthedocs.io/en/latest/usage.html)
-  
+---
 ## References
 - [Arduino Nano ESP32 User Manual](https://docs.arduino.cc/tutorials/nano-esp32/cheat-sheet/)
 - [Hall sensor](https://sensorkit.joy-it.net/en/sensors/ky-024)
@@ -134,7 +155,6 @@ This project is supported by the Open Source Hardware Enterprise at Michigan Tec
 - [Github README Doc](https://github.com/banesullivan/README)
 
 ---
-
 ## ⚖️ License
 
 Every file in this repository is covered by one of the licenses below.
