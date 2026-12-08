@@ -26,9 +26,9 @@ The repository is organized as follows:
  
    Link: [Release](Releases)
  
-4. **Step** -
+4. **Step and Assembly** -
  
-   Link: [Step](Step)
+   Link: [Physical Model](Physcial Model)
  
 5. **App** - 
  
