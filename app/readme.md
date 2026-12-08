@@ -81,4 +81,4 @@ Conversion writes `image.txt` in the current working directory. It contains the 
 #FF0000,#00FF00,#0000FF,...
 ```
 
-Each row must contain 25 six-digit hex colors for upload.
+Each row must contain the number of leds in the fan in six-digit hex colors for upload.
