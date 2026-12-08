@@ -36,7 +36,7 @@ The repository is organized as follows:
  
 7. **Documents** -
  
-   Link: [Documnets](Documents)
+   Link: [Documents](Documents)
 
 ## Features
 - Open-source hardware and frimware
