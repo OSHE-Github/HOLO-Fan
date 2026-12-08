@@ -2,65 +2,74 @@
 This project is about designing and building an open-source holographic display fan for outreach events and educational demonstration.
 
 ## Project Details
-The HOLO-Fan project is
+The HOLO-Fan project centers on the development of an open-source holographic display utilizing Persistence of Vision (POV) technology. While commercial LED fans are available, they typically function as "closed" proprietary hardware, restricting user modification or the integration of external programming. This project provides a fully transparent, bottom-up design—encompassing both the 2D-printed structural frame and the underlying control code—allowing for universal repair, customization, and expansion.
 
-![logo](./Documents/OSHE_Logo_300PPI.png)
+
+![logo](./Documents/OSHE_Logo_300PPI.png)  
+<div align="center">
+
+![HoloFan image]()
+  
+</div>
 
 ## Current State
 - A functional motor and slip ring
-- The Baldes (LEDs) performs as intended once the update is installed
+- The Blades (LEDs) performs as intended once the update is installed
 - Quiet safety Enclosement
 - App simulation and Image Conversion
   
-## Project Structure
+## 📋 Project Structure
 The repository is organized as follows:
-1. **Arduino** - 
- 
+1. **Arduino** -
+
    Link: [Arduino](Arduino)
+   
+2. **Documents** -
  
-2. **PCB** -
+   Link: [Documents](Documents)
+ 
+4. **PCB** -
  
    Link: [PCB](PCB)
  
-3. **Release** - Download app for simulation for holofan
- 
-   Link: [Release](Releases)
- 
-4. **Step and Assembly** -
+5. **Step and Assembly** -
 
     Link: [Physical Model]( https://github.com/OSHE-Github/HOLO-Fan/tree/cce1135705a92cb83c90cb20e73367e4d95289e1/Physical%20Model)
  
-6. **App** - 
+6. **Release** - Download app for simulation for Holo-fan
  
+   Link: [Release](Releases)
+ 
+7. **Desktop App** - 
+
    Link: [app](app)
- 
-7. **Documents** -
- 
-   Link: [Documents](Documents)
 
 ## Features
 - Open-source hardware and frimware
 - 3D-printeable frame
 - 
 
-## System 
-- 
+## 📂 Documentation  
 
-## Bill of Materials
-BOM includes the  ESP32 nano board, motor, resistors, capacitor, PCBs, etc.
+### 💸 Bill of Materials
 
-| | Result |  |
-|---|---|
-| **Speed** | ~**511 parts per hour** on average over four 23-part runs (best 527); target 500 |
+[BOM](https://github.com/OSHE-Github/HOLO-Fan/blob/main/Documents/HOLOFan%20Bill%20of%20Materials.xlsx) includes the  ESP32 nano board, motor, resistors, capacitor, PCBs, etc.
 
-[BOM](https://github.com/OSHE-Github/HOLO-Fan/blob/main/Documents/HOLOFan%20Bill%20of%20Materials.xlsx)
+### Fan blades Schematic
+
+[Full Schematic](https://github.com/OSHE-Github/HOLO-Fan/blob/main/Documents/) includes a pdf version of the PCB blades. 
+
+### Checklist
+
+### Images
+
 
 ## Tools Used
 ### Software
-- Arduino IDE
+- Arduino IDE 
 - KiCad
 - GitHub Desktop
-- 
+- OnShape (frame design)
 
 ### Hardware
 - 3D printer
@@ -68,13 +77,13 @@ BOM includes the  ESP32 nano board, motor, resistors, capacitor, PCBs, etc.
 - Multimeter
 - Power supply
 - Tweezers
-- 
+- Hot air station
 
 ## Assembly Overview
 1. 
 [Assembly Guide]()
 
-## Next on the Project
+## 🚧 Next on the Project
 1. Bluetooth between app and microcontroller
 2. Better power distributing
 3. Redesigned Frame
@@ -85,13 +94,34 @@ BOM includes the  ESP32 nano board, motor, resistors, capacitor, PCBs, etc.
 For the Enterprise Program at Michigan Tech there is a end of semester and project report for the project to summarize the progress of the project.
 [Report - Fall 2026]()
 
-## Acknowledgements
+## 👥 Team
+
+**Current team (Fall 2026):** Emma Albert, Jackson Wiles, Auston Deegan, Lindsay Stone, Alycia Greer
+
+## 🤝 Acknowledgements
 This project is supported by the Open Source Hardware Enterprise at Michigan Technological University.
 
-## Helpful Links
+## Helpful Links (including Libraries)
 - [pov-library](https://github.com/shurik179/pov-library)
+- [Arduino - Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel)
+- [Arduino - BLE](https://docs.arduino.cc/libraries/arduinoble/)
+- [Arduino - SpiNINA](https://github.com/arduino-libraries/Arduino_SpiNINA)
 - [Bluetooth Scanner](https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-Desktop)
-- 
+- [Python - Math](https://docs.python.org/3/library/math.html)
+- [Python - Time](https://docs.python.org/3/library/time.html#module-time)
+- [Python - Numpy](https://numpy.org/doc/stable/user/absolute_beginners.html)
+- [Python - Tkinter](https://docs.python.org/3/library/tkinter.html)
+- [Python - Python Imaging Library](https://pillow.readthedocs.io/en/stable/handbook/tutorial.html)
+- [Python - OS](https://docs.python.org/3/library/os.html)
+- [Python - Sys](https://docs.python.org/3/library/sys.html#module-sys)
+- [Python - Cv2](https://pypi.org/project/opencv-python/#user-content-documentation-for-opencv-python)
+- [Python - Asyncio](https://docs.python.org/3/library/asyncio.html#module-asyncio)
+- [Python - Concurrent](https://docs.python.org/3/library/concurrency.html)
+- [Python - Pathlib](https://docs.python.org/3/library/pathlib.html#module-pathlib)
+- [Python - Queue](https://docs.python.org/3/library/queue.html#module-queue)
+- [Python - Re](https://docs.python.org/3/library/re.html#module-re)
+- [Python - Threading](https://docs.python.org/3/library/threading.html)
+- [Python - bleak](https://bleak.readthedocs.io/en/latest/usage.html)
   
 ## References
 - [Arduino Nano ESP32 User Manual](https://docs.arduino.cc/tutorials/nano-esp32/cheat-sheet/)
