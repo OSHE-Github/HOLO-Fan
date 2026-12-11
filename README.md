@@ -10,7 +10,7 @@ This project is about designing and building an open-source holographic display 
 The HOLO-Fan project centers on the development of an open-source holographic display utilizing Persistence of Vision (POV) technology. While commercial LED fans are available, they typically function as "closed" proprietary hardware, restricting user modification or the integration of external programming. This project provides a fully transparent, bottom-up design—encompassing both the 2D-printed structural frame and the underlying control code—allowing for universal repair, customization, and expansion.
 
 
-![logo](./Documents/OSHE_Logo_300PPI.png)  
+![logo](./Documents/Images/OSHE_Logo_300PPI.png)  
 <div align="center">
 
 ![HoloFan image]()
@@ -37,29 +37,17 @@ The HOLO-Fan project centers on the development of an open-source holographic di
 ---
 ## 📋 Project Structure
 The repository is organized as follows:
-1. **Arduino** - Code for Arduino Nano with the libraries. To connect with the the app and display images on the fan. 
-
-   Link: [Arduino](Arduino)
+1. **[Arduino](./Arduino)** - Code for Arduino Nano with the libraries. To connect with the the app and display images on the fan. 
    
-2. **Documents** - The Documents that can be used as a guide or checklist.
+2. **[Documents](./Documents)** - The Documents that can be used as a guide or checklist.
  
-   Link: [Documents](Documents)
+4. **[PCB](./PCB)** - LED blade PCB files including schenmatic.
  
-4. **PCB** - Led Blade PCB files including schenmatic.
+5. **[Step and Assembly](https://github.com/OSHE-Github/HOLO-Fan/tree/cce1135705a92cb83c90cb20e73367e4d95289e1/Physical%20Model)** - Physical Model is the 3D Printable and Assembly Model files.
  
-   Link: [PCB](PCB)
+6. **[Desktop App](./Releases)** - Releases is a downloadable app for simulation for Holo-fan and uploading the image to the Fan.
  
-5. **Step and Assembly** - 3D Printable and Assembly Model Files
-
-    Link: [Physical Model](https://github.com/OSHE-Github/HOLO-Fan/tree/cce1135705a92cb83c90cb20e73367e4d95289e1/Physical%20Model)
- 
-6. **Desktop App** - Download app for simulation for Holo-fan and uploading the image to the Fan.
- 
-   Link: [Release](Releases)
- 
-7. **App Code** - Python code for the simulation app.
-
-   Link: [app](app)
+7. **[App Code](app)** - Python code for the simulation app.
 
 ---
 ## 📂 Documentation 
@@ -79,7 +67,8 @@ The repository is organized as follows:
 [ENT4950/60 Checklist](https://docs.google.com/document/d/12a1ihb3GrcUq2LZRfvnC2uv3_n-0K84G/edit?usp=sharing&ouid=102576282341984296101&rtpof=true&sd=true)
 
 ### 📷 Images
-[]()
+
+[Image Folder](./Documents/Images)
 
 ---
 ## 🛠️ Tools Used
@@ -103,18 +92,14 @@ The repository is organized as follows:
 [Assembly Guide]()
 
 ---
+
 ## 🚧 Next on the Project
 1. Bluetooth between app and microcontroller
 2. Better power distributing
 3. Redesigned Frame
 4. Cable Management and Black PCB Blades
 5. More human factor testing
-
----
-## 📜 Semester End Report
-For the Enterprise Program at Michigan Tech there is a end of semester and project report for the project to summarize the progress of the project.
-[Report - Fall 2026]()
-
+   
 ---
 ## 👥 Team
 
