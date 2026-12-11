@@ -37,32 +37,32 @@ The HOLO-Fan project centers on the development of an open-source holographic di
 ---
 ## 📋 Project Structure
 The repository is organized as follows:
-1. **Arduino** -
+1. **Arduino** - Code for Arduino Nano with the libraries. To connect with the the app and display images on the fan. 
 
    Link: [Arduino](Arduino)
    
-2. **Documents** -
+2. **Documents** - The Documents that can be used as a guide or checklist.
  
    Link: [Documents](Documents)
  
-4. **PCB** -
+4. **PCB** - Led Blade PCB files including schenmatic.
  
    Link: [PCB](PCB)
  
-5. **Step and Assembly** -
+5. **Step and Assembly** - 3D Printable and Assembly Model Files
 
     Link: [Physical Model](https://github.com/OSHE-Github/HOLO-Fan/tree/cce1135705a92cb83c90cb20e73367e4d95289e1/Physical%20Model)
  
-6. **Desktop App** - Download app for simulation for Holo-fan
+6. **Desktop App** - Download app for simulation for Holo-fan and uploading the image to the Fan.
  
    Link: [Release](Releases)
  
-7. **App Code** - 
+7. **App Code** - Python code for the simulation app.
 
    Link: [app](app)
 
 ---
-## 📂 Documentation  
+## 📂 Documentation 
 
 ### 💸 Bill of Materials
 
@@ -76,7 +76,10 @@ The repository is organized as follows:
 
 ### ✔️ Checklist
 
+[ENT4950/60 Checklist](https://docs.google.com/document/d/12a1ihb3GrcUq2LZRfvnC2uv3_n-0K84G/edit?usp=sharing&ouid=102576282341984296101&rtpof=true&sd=true)
+
 ### 📷 Images
+[]()
 
 ---
 ## 🛠️ Tools Used
