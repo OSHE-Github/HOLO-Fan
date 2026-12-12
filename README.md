@@ -9,15 +9,8 @@ This project is about designing and building an open-source holographic display 
 ## Project Details
 The HOLO-Fan project centers on the development of an open-source holographic display utilizing Persistence of Vision (POV) technology. While commercial LED fans are available, they typically function as "closed" proprietary hardware, restricting user modification or the integration of external programming. This project provides a fully transparent, bottom-up design—encompassing both the 2D-printed structural frame and the underlying control code—allowing for universal repair, customization, and expansion.
 
-
-![logo](./Documents/Images/OSHE_Logo_300PPI.png)
-
-<div align="center">
-
-![Holo-Fan_image](https://github.com/OSHE-Github/HOLO-Fan/blob/526ff2bbf177e3f9fd9d9959f222fa69305d5bf9/Documents/Images/HoloFan.gif)
-
-</div>
-
+ <img src="./Documents/Images/HoloFan.gif" width="300" height="500">
+ 
 ---
 ## Current State
 - A functional motor and slip ring
@@ -69,11 +62,9 @@ The repository is organized as follows:
 
 ### 📷 Images
 
-<div align="center">
+  <img src="./Documents/Images/IMG_7155.gif" width="300" height="500">
   
-  ![LED BladesTest](./Documents/Images/IMG_7155.gif)
   *PCB Blade Test*
-</div>
 
 [Image Folder](./Documents/Images)
 
@@ -115,6 +106,8 @@ The repository is organized as follows:
 ---
 ## 🤝 Acknowledgements
 This project is supported by the [Open Source Hardware Enterprise](https://oshe.io/) at Michigan Technological University and Bambu Labs.
+
+<img src="./Documents/Images/OSHE_Logo_300PPI.png" width="150" height="150"> <img src="https://cdn.shopify.com/s/files/1/0224/5205/files/Untitled_2000_x_500_px_8.png?v=1740692894" width="450" height="100">
 
 ---
 ## Helpful Links (including Libraries)
