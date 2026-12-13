@@ -1,0 +1,8 @@
+# Physical Model
+
+## 📋 Structure
+ 
+
+## 🕸️ Methodology
+
+
