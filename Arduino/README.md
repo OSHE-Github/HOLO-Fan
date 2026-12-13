@@ -1,16 +1,20 @@
 # Arduino Nano ESP32 code
 
 ## 📋 Structure
- - (HOLO_Fan_BLE_Only_Test](HOLO_Fan_BLE_Only_Test): Folder that has Arduino code only for Bluetooth testing.
- - (HOLO_Fan_NanoESP32_BLE_API](HOLO_Fan_NanoESP32_BLE_API): Folder that has Arduino code for the full function fan.
- - (Hall_switch_Sensor](Hall_switch_Sensor): Folder that has Arduino code from the documentation for the magnet sensor.
- - (libraries)[libraries]: Folder that hold the library that is use in the code.
-   | - [Adafruit NeoPixel](./libraries/Adafruit_NeoPixel): Controlling LED library.
-   | - [ArduinoBLE](./libraries/ArduinoBLE): Bluetooth library.
-   | - [Arduino SpiNINA](./libraries/Arduino_SpiNINA): Support NeoPixel library.
- - (strandtest)[strandtest]: Folder that has Arduino code for the only using the LED in the blade *Also in the [Adafruit NeoPixel](./libraries/Adafruit_NeoPixel) library*. 
+ - [HOLO_Fan_BLE_Only_Test](HOLO_Fan_BLE_Only_Test): Folder that has Arduino code only for Bluetooth testing.
+ - [HOLO_Fan_NanoESP32_BLE_API](HOLO_Fan_NanoESP32_BLE_API): Folder that has Arduino code for the full function fan.
+ - [Hall_switch_Sensor](Hall_switch_Sensor): Folder that has Arduino code from the documentation for the magnet sensor.
+ - [Libraries](libraries): Folder that hold the library that is use in the code.
+   
+   | [Adafruit NeoPixel](./libraries/Adafruit_NeoPixel): Controlling LED library.
+   
+   | [ArduinoBLE](./libraries/ArduinoBLE): Bluetooth library.
+   
+   | [Arduino SpiNINA](./libraries/Arduino_SpiNINA): Support NeoPixel library.
+   
+ - [Strandtest](strandtest): Folder that has Arduino code for the only using the LED in the blade, *Also in the [Adafruit NeoPixel](./libraries/Adafruit_NeoPixel) library*. 
 
-
+---
 ## 🕸️ Methodology
 
 ### 🎮 Microcontroller
@@ -21,9 +25,7 @@ The microcontroller that we picked for this project was the [Arduino Nano ESP32]
 
 To connect the microcontroller without dismantling the fan apart to upload an image to display. We coded it to connect to any device in range as well as when the desktop application wanted to connect to the fan. Using the [Arduino BLE](https://docs.arduino.cc/libraries/arduinoble/) library to configure the Arduino Nano ESP32. Will adding a simple color coordination display on the microcontroller for when it has been connected or scanning.  
 
-
 ### 🧲 Hall effect Sensor
 
-The KY-024 is a linear hall sensor that measures both the strength and polarity of a magnetic field using a 49E Hall-effect sensor paired with an LM393 comparator. Its analog output gives a voltage proportional to field intensity for position sensing and RPM detection. Connected to the microcontroller to correct the displaying image on the fan and sent the RPM to the Desktop app.
-
+The [KY-024](https://arduinomodules.info/ky-024-linear-magnetic-hall-module/) is a linear hall sensor that measures both the strength and polarity of a magnetic field using a 49E Hall-effect sensor paired with an LM393 comparator. Its analog output gives a voltage proportional to field intensity for position sensing and RPM detection. Connected to the microcontroller to correct the displaying image on the fan and sent the RPM to the Desktop app.
 
