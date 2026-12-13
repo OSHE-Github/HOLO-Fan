@@ -108,7 +108,7 @@ The repository is organized as follows:
 2. Connect computer to the microcontroller via USB-C
 3. Upload image through app and send to microcontroller
 4. Disconnect USB-C cable from microcontroller and reattach any parts that were disconnected from the physical model to access to the microcontroller
-5. Plug in wall port and turn on the rocker switch. LED blades should light up with the intended image, but not move
+5. Plug in wall port and turn on the rocker switch. LED blades should light up with the intended image, but not move. If they do not appear, the copper tape on the slip ring may need to be replaced.
 6. Slowly ramp up the motor controller until fan speed is appropriate for use
 7. When finished, ramp down the motor controller before turning on the fan to eliminate risk of overcurrent
 8. Unplug from wall and store in a dry, inside environment
