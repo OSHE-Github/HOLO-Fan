@@ -99,10 +99,21 @@ The repository is organized as follows:
 10. Wire and mount blades to central rotor hub
 11. Install central hub cap
 12. Connect slip ring to motor, rear cover, and safety enclosure
-[Assembly Guide](https://github.com/OSHE-Github/HOLO-Fan/blob/main/Physical%20Model/Holo-Fan%20Assembly%20Guide.pdf)
+
+[In Depth Assembly Guide](https://github.com/OSHE-Github/HOLO-Fan/blob/main/Physical%20Model/Holo-Fan%20Assembly%20Guide.pdf)
 
 ---
+## 🎮 Instruction for Use
+1. Download Release and app downloads
+2. Connect computer to the microcontroller via USB-C
+3. Upload image through app and send to microcontroller
+4. Disconnect USB-C cable from microcontroller and reattach any parts that were disconnected from the physical model to access to the microcontroller
+5. Plug in wall port and turn on the rocker switch. LED blades should light up with the intended image, but not move
+6. Slowly ramp up the motor controller until fan speed is appropriate for use
+7. When finished, ramp down the motor controller before turning on the fan to eliminate risk of overcurrent
+8. Unplug from wall and store in a dry, inside environment
 
+---
 ## 🚧 Next on the Project
 1. Bluetooth between app and microcontroller
 2. Better power distributing
