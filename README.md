@@ -87,8 +87,19 @@ The repository is organized as follows:
 
 ---
 ## ⚙️ Assembly Overview
-1. 
-[Assembly Guide]()
+1. Print 3D models found in the Physical Model folder
+2. Order at least 4 PCB blades found in PCBs
+3. Gather the rest of the component found in the BOM
+4. Add Threaded Inserts into the 3D printed models as needed
+5. Cut PC/Acrylic front sheilding
+6. Secure base electronics (specified in Assembly Guide document)
+7. Close base enclosure and verify stand column and motor mount alignment
+8. Prepare slip ring shaft and Hall Sensor
+9. Assemble PCB fan blades
+10. Wire and mount blades to central rotor hub
+11. Install central hub cap
+12. Connect slip ring to motor, rear cover, and safety enclosure
+[Assembly Guide](https://github.com/OSHE-Github/HOLO-Fan/blob/main/Physical%20Model/Holo-Fan%20Assembly%20Guide.pdf)
 
 ---
 
