@@ -1,4 +1,4 @@
-# Firmware on Desktop Application 
+# Desktop Application 
 
 [HOLO_Fan_Desktop](HOLO_Fan_Desktop_1-4.exe): This is a windows application
 
@@ -6,8 +6,5 @@ To control the fan and upload custom images a desktop application was created. T
 
 **[App Code](app)** - Python code for the image processing, image drawing and fan simulation.
 
-<img src="../Documents/Images/Desktop_App.png" width="500" height="500">
-
-
-
+<img src="../Documents/Images/Desktop_App.png" width="700" height="700">
 
