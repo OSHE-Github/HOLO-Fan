@@ -38,7 +38,7 @@ The repository is organized as follows:
  
 4. **[PCB](./PCB)** - LED blade PCB files including schematics.
  
-5. **[Step and Assembly](https://github.com/OSHE-Github/HOLO-Fan/tree/cce1135705a92cb83c90cb20e73367e4d95289e1/Physical%20Model)** - Physical Model is the 3D Printable and Assembly Model files.
+5. **[Step and Assembly](https://github.com/OSHE-Github/HOLO-Fan/tree/891f65c71fe1a562c8a4a08d65d88c4e0fe343fd/Physical%20Model)** - Physical Model is the 3D Printable and Assembly Model files.
  
 6. **[Desktop App](./Releases)** - Releases is a downloadable app for simulation for Holo-fan and uploading the image to the Fan.
  
